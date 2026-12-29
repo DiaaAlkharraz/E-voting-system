@@ -1,0 +1,45 @@
+services:
+  hardhat:
+    build:
+      context: .
+      target: app
+    command: ["npx", "hardhat", "node", "--hostname", "0.0.0.0"]
+    ports:
+      - "8545:8545"
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://127.0.0.1:8545', (r) => process.exit(r.statusCode < 500 ? 0 : 1)).on('error', () => process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+
+  backend:
+    build:
+      context: .
+      target: app
+    command: ["sh", "-c", "if [ ! -f data/authority-secrets.json ]; then node scripts/generate-data.js; fi && npx hardhat run scripts/deploy.js --network localhost && node server/authority.js"]
+    environment:
+      RPC_URL: http://hardhat:8545
+      AUTHORITY_PORT: 3001
+    ports:
+      - "${BACKEND_PORT:-3001}:3001"
+    volumes:
+      - authority-data:/app/data
+    depends_on:
+      hardhat:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: .
+      target: frontend
+    command: ["npm", "run", "dev", "--", "--host", "0.0.0.0"]
+    environment:
+      VITE_API_TARGET: http://backend:3001
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  authority-data:

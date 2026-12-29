@@ -1,0 +1,1095 @@
+{
+  "electionTitle": "University Student Council Election 2026-2027",
+  "generatedAt": "2026-12-28T22:17:58.065Z",
+  "numYears": 5,
+  "winnersPerYear": 2,
+  "totalWinners": 10,
+  "rsaModulusBits": 2048,
+  "years": {
+    "1": {
+      "year": 1,
+      "label": "Year 1 — Freshman",
+      "shortLabel": "Year 1",
+      "programFocus": "Foundations & Core CS",
+      "merkleRoot": "0x278ce82f4ee33d62dca8ac9aa849e0f90f61e1538b5ed70b2662ca2fe8f78d33",
+      "eligibleCount": 12,
+      "rsaPublicKey": {
+        "modulusBits": 2048,
+        "modByteLength": 256,
+        "modulusHex": "0xad75af2d5d7574e2bf4a8b048c75b842678782999417dad8bfedbbc35e9153eb152c481f99498826cca0f5feed5b6540581004d7758fdb0f7fed0f05a1e0c6fd09fba5fcfe571dbadb59db74cd11223de08bb8fc20433075a064218ef7ab24be408cd0828acc6eaf78e473e9f3fa7272565289e1422728122a56c9907271ae86c0ce8ff96b60b942f4e2e29fd683d6b3ffb5994a3f19ecb67708777b5025e7c0af553f8c47d39f11fbb7af382168e0917528fb27ed11256d405b19beac6bbea85bc06fa84da7140f80a70d66d43bf1a2febfd7c34e5594a431ed0419b2257d235d95d3240b1dc9ca2c71c9be65d5dfcb8deb427943d1f91c8da13a1878d98631",
+        "exponentHex": "0x010001"
+      },
+      "candidates": [
+        {
+          "id": 101,
+          "name": "Alice Martin",
+          "program": "B.Sc. Computer Science",
+          "manifesto": "24/7 freshman lab access, peer tutoring circles, and open study notes.",
+          "year": 1
+        },
+        {
+          "id": 102,
+          "name": "Bilal Hassan",
+          "program": "B.Sc. Software Engineering",
+          "manifesto": "Weekly coding clinics, starter Git workshops, and hackathon travel grants.",
+          "year": 1
+        },
+        {
+          "id": 103,
+          "name": "Clara Chen",
+          "program": "B.Sc. Cybersecurity",
+          "manifesto": "Intro CTF club, stronger campus Wi-Fi privacy, and password-manager workshops.",
+          "year": 1
+        },
+        {
+          "id": 104,
+          "name": "David Okafor",
+          "program": "B.Sc. Computer Science",
+          "manifesto": "Welcome mentorship pairing every Year 1 student with a senior buddy.",
+          "year": 1
+        },
+        {
+          "id": 105,
+          "name": "Emma Rossi",
+          "program": "B.Sc. Data Science",
+          "manifesto": "Transparent exam prep timelines and shared past-paper repositories.",
+          "year": 1
+        }
+      ],
+      "students": [
+        {
+          "id": "Y1-001",
+          "name": "Alice Martin",
+          "email": "alice.martin@uni.edu",
+          "major": "Computer Science",
+          "year": 1,
+          "leaf": "0x2f438ced8f4ce12da6e764bbb5640492276085fe23ddeff46295d368d1d196dc",
+          "merkleProof": [
+            "0x7c0a2bdea00531f22f5771aa78dbc99ecadd1e4442a8080cc8e5a68d26d26a21",
+            "0x14fd9f70fe50680da09520ac52f7dd8e63c7d18c557e8e8f74eb963113435a47",
+            "0x9bf575a472485fb505c09c61c51e0b3e6b80076ea2fa406a31a07c19ba324cf8",
+            "0xc8bb0ada38c0942bedac237c744ba309bd4f1fb34a9660487731c4369932452f"
+          ]
+        },
+        {
+          "id": "Y1-002",
+          "name": "Bilal Hassan",
+          "email": "bilal.hassan@uni.edu",
+          "major": "Software Eng.",
+          "year": 1,
+          "leaf": "0x7c0a2bdea00531f22f5771aa78dbc99ecadd1e4442a8080cc8e5a68d26d26a21",
+          "merkleProof": [
+            "0x2f438ced8f4ce12da6e764bbb5640492276085fe23ddeff46295d368d1d196dc",
+            "0x14fd9f70fe50680da09520ac52f7dd8e63c7d18c557e8e8f74eb963113435a47",
+            "0x9bf575a472485fb505c09c61c51e0b3e6b80076ea2fa406a31a07c19ba324cf8",
+            "0xc8bb0ada38c0942bedac237c744ba309bd4f1fb34a9660487731c4369932452f"
+          ]
+        },
+        {
+          "id": "Y1-003",
+          "name": "Clara Chen",
+          "email": "clara.chen@uni.edu",
+          "major": "Cybersecurity",
+          "year": 1,
+          "leaf": "0x7d398ce5cb5bff65765ab1d6531b22a26ca95bfe65f04a515716dd508310b154",
+          "merkleProof": [
+            "0xc436da3a2004d25072d2e60ddd4c1ed6f99c97347b4e70ddfe3cde972b04c830",
+            "0x10841e2567ac696ff45b04aa018e2892a47c50c651b000ab006d662ef8b259ca",
+            "0x9bf575a472485fb505c09c61c51e0b3e6b80076ea2fa406a31a07c19ba324cf8",
+            "0xc8bb0ada38c0942bedac237c744ba309bd4f1fb34a9660487731c4369932452f"
+          ]
+        },
+        {
+          "id": "Y1-004",
+          "name": "David Okafor",
+          "email": "david.okafor@uni.edu",
+          "major": "Computer Science",
+          "year": 1,
+          "leaf": "0xc436da3a2004d25072d2e60ddd4c1ed6f99c97347b4e70ddfe3cde972b04c830",
+          "merkleProof": [
+            "0x7d398ce5cb5bff65765ab1d6531b22a26ca95bfe65f04a515716dd508310b154",
+            "0x10841e2567ac696ff45b04aa018e2892a47c50c651b000ab006d662ef8b259ca",
+            "0x9bf575a472485fb505c09c61c51e0b3e6b80076ea2fa406a31a07c19ba324cf8",
+            "0xc8bb0ada38c0942bedac237c744ba309bd4f1fb34a9660487731c4369932452f"
+          ]
+        },
+        {
+          "id": "Y1-005",
+          "name": "Emma Rossi",
+          "email": "emma.rossi@uni.edu",
+          "major": "Data Science",
+          "year": 1,
+          "leaf": "0xdc3edeca67ec0bb821bae76ac10322af5e5efb00adeecc582956c203c24eef79",
+          "merkleProof": [
+            "0xc811245a300e6f069cf9c30dd51670f0d93c904da29bb6d1eabb9b57b4b2c6ab",
+            "0x0ed2d0a8ce97985e6ebafc12379a87b743c3890411413e2d07b343de2ce85190",
+            "0xaee7f1e006d206bca6cadc582d65e6714258bab2289f4e6b205ebfd5882bbd3e",
+            "0xc8bb0ada38c0942bedac237c744ba309bd4f1fb34a9660487731c4369932452f"
+          ]
+        },
+        {
+          "id": "Y1-006",
+          "name": "Farid Mansour",
+          "email": "farid.mansour@uni.edu",
+          "major": "Mathematics",
+          "year": 1,
+          "leaf": "0xc811245a300e6f069cf9c30dd51670f0d93c904da29bb6d1eabb9b57b4b2c6ab",
+          "merkleProof": [
+            "0xdc3edeca67ec0bb821bae76ac10322af5e5efb00adeecc582956c203c24eef79",
+            "0x0ed2d0a8ce97985e6ebafc12379a87b743c3890411413e2d07b343de2ce85190",
+            "0xaee7f1e006d206bca6cadc582d65e6714258bab2289f4e6b205ebfd5882bbd3e",
+            "0xc8bb0ada38c0942bedac237c744ba309bd4f1fb34a9660487731c4369932452f"
+          ]
+        },
+        {
+          "id": "Y1-007",
+          "name": "Grace Kim",
+          "email": "grace.kim@uni.edu",
+          "major": "Software Eng.",
+          "year": 1,
+          "leaf": "0x0b2db33f00aca2010cc392c0bad720b0aeda34c30f1afe44e0e12f69098e8812",
+          "merkleProof": [
+            "0xc4ead91efcb30d6f337638755d290dcc970e8aecd9033d84faf6f7920899683e",
+            "0x889bdb7662075027762f995dc98b327f7b5e8589cefcf87f366760139730fc96",
+            "0xaee7f1e006d206bca6cadc582d65e6714258bab2289f4e6b205ebfd5882bbd3e",
+            "0xc8bb0ada38c0942bedac237c744ba309bd4f1fb34a9660487731c4369932452f"
+          ]
+        },
+        {
+          "id": "Y1-008",
+          "name": "Henry Novak",
+          "email": "henry.novak@uni.edu",
+          "major": "Computer Science",
+          "year": 1,
+          "leaf": "0xc4ead91efcb30d6f337638755d290dcc970e8aecd9033d84faf6f7920899683e",
+          "merkleProof": [
+            "0x0b2db33f00aca2010cc392c0bad720b0aeda34c30f1afe44e0e12f69098e8812",
+            "0x889bdb7662075027762f995dc98b327f7b5e8589cefcf87f366760139730fc96",
+            "0xaee7f1e006d206bca6cadc582d65e6714258bab2289f4e6b205ebfd5882bbd3e",
+            "0xc8bb0ada38c0942bedac237c744ba309bd4f1fb34a9660487731c4369932452f"
+          ]
+        },
+        {
+          "id": "Y1-009",
+          "name": "Ines Haddad",
+          "email": "ines.haddad@uni.edu",
+          "major": "Cybersecurity",
+          "year": 1,
+          "leaf": "0x419a9da7c945214898c6e26f28b987028b1db863858f48ea1aca73bb675b67f8",
+          "merkleProof": [
+            "0x3ec12d1b3de8cded2bf10c124322c4380377571b141d06f7d9ff97777fc72e92",
+            "0xc4352e49261b65fc1d6578685354d2cb839fc9a5681fd010085458fe04cfe8a4",
+            "0x7300576ebf4ba7f00228346d7df83e461c734a7c56b21b0aca93a86774e9239b"
+          ]
+        },
+        {
+          "id": "Y1-010",
+          "name": "Jonas Berg",
+          "email": "jonas.berg@uni.edu",
+          "major": "AI & Robotics",
+          "year": 1,
+          "leaf": "0x3ec12d1b3de8cded2bf10c124322c4380377571b141d06f7d9ff97777fc72e92",
+          "merkleProof": [
+            "0x419a9da7c945214898c6e26f28b987028b1db863858f48ea1aca73bb675b67f8",
+            "0xc4352e49261b65fc1d6578685354d2cb839fc9a5681fd010085458fe04cfe8a4",
+            "0x7300576ebf4ba7f00228346d7df83e461c734a7c56b21b0aca93a86774e9239b"
+          ]
+        },
+        {
+          "id": "Y1-011",
+          "name": "Keiko Sato",
+          "email": "keiko.sato@uni.edu",
+          "major": "Data Science",
+          "year": 1,
+          "leaf": "0x4f60a690615651aa43f3d87b3244d915a1f8bc408c7de45dbf84cda3a5db6f80",
+          "merkleProof": [
+            "0x95caaf2fcbddeb35754682a3ec115a09373dd76b0bf10020311aa8b6489c8f9e",
+            "0xaf025852eefe4a330da48600e0c7dec442efc86aabf7d81a40a8524bc4b3f6f5",
+            "0x7300576ebf4ba7f00228346d7df83e461c734a7c56b21b0aca93a86774e9239b"
+          ]
+        },
+        {
+          "id": "Y1-012",
+          "name": "Lucas Silva",
+          "email": "lucas.silva@uni.edu",
+          "major": "Computer Science",
+          "year": 1,
+          "leaf": "0x95caaf2fcbddeb35754682a3ec115a09373dd76b0bf10020311aa8b6489c8f9e",
+          "merkleProof": [
+            "0x4f60a690615651aa43f3d87b3244d915a1f8bc408c7de45dbf84cda3a5db6f80",
+            "0xaf025852eefe4a330da48600e0c7dec442efc86aabf7d81a40a8524bc4b3f6f5",
+            "0x7300576ebf4ba7f00228346d7df83e461c734a7c56b21b0aca93a86774e9239b"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "year": 2,
+      "label": "Year 2 — Sophomore",
+      "shortLabel": "Year 2",
+      "programFocus": "Algorithms & Systems",
+      "merkleRoot": "0xbdd6d1f218887b0f741203615267aaa1ec72ceea6883a4b0482e21d4fb23554a",
+      "eligibleCount": 12,
+      "rsaPublicKey": {
+        "modulusBits": 2048,
+        "modByteLength": 256,
+        "modulusHex": "0xad3589168ad26ba813e92b5b6e647fbc0e61311e4bbff5fb731eccc176c9f74167833e6c97096200390afe9fddaecf126df90146cdea52837c21fae4a9b1b5a526600f78bfcda76872e496ab209e301ba412a594949e58a7f4b1da8b7aa09f7e18b658d188f75709efd4d70ef4b5f1ebf10cc73f5b4da5cccfd5e72160c2ddea6c1b3d316189b764fd112b16bd18b30e5389be923a9b7bd55d772a27c853e3ddf2fc2ee799f9460aca97b41d3ec7aaebb4f0656ee5600733db7f4d60db1cebc7448b0eda1a9270d2663356e6c26b00d5dbf5cf0e556773d93f81f6b5537118b4c82a3ca786dbaf0079682de0edcc76539a3e0b47eaa2dcc5d87c69e7c2774023",
+        "exponentHex": "0x010001"
+      },
+      "candidates": [
+        {
+          "id": 201,
+          "name": "Maya Patel",
+          "program": "B.Sc. Computer Science",
+          "manifesto": "Algorithmic study jams and fairer lab grading rubrics.",
+          "year": 2
+        },
+        {
+          "id": 202,
+          "name": "Noah Weber",
+          "program": "B.Sc. Cybersecurity",
+          "manifesto": "Hands-on Linux & network security bootcamps for sophomores.",
+          "year": 2
+        },
+        {
+          "id": 203,
+          "name": "Olivia Laurent",
+          "program": "B.Sc. Software Engineering",
+          "manifesto": "Modern Git/CI tooling in team projects and recruiter coffee chats.",
+          "year": 2
+        },
+        {
+          "id": 204,
+          "name": "Paulo Mendes",
+          "program": "B.Sc. Data Science",
+          "manifesto": "Shared GPU notebook quota for Year 2 applied statistics courses.",
+          "year": 2
+        },
+        {
+          "id": 205,
+          "name": "Rania Khoury",
+          "program": "B.Sc. AI & Robotics",
+          "manifesto": "Hardware loaner kits and interdisciplinary mini-project showcases.",
+          "year": 2
+        }
+      ],
+      "students": [
+        {
+          "id": "Y2-001",
+          "name": "Maya Patel",
+          "email": "maya.patel@uni.edu",
+          "major": "Computer Science",
+          "year": 2,
+          "leaf": "0xe7ffe4fe51e27a8d294c56658e540e63a44f1297df9256992a21cf8e33ca7e8c",
+          "merkleProof": [
+            "0x691e798052d0c2f8e72d9682245563c37771317f88a66a451546b032f050b99a",
+            "0x836f934f8e659133c0cb73bc13e6d7d3b64dd36f0724e93e0beb94bd3fda2013",
+            "0xefcd0fb798edd4b84c618db4fa98524cff070d60dc539c1b5fa413974be11838",
+            "0x87b5f97d503ddcf4a64778cc3e75a8decd621a84c82be212e240b2bfe151f40e"
+          ]
+        },
+        {
+          "id": "Y2-002",
+          "name": "Noah Weber",
+          "email": "noah.weber@uni.edu",
+          "major": "Cybersecurity",
+          "year": 2,
+          "leaf": "0x691e798052d0c2f8e72d9682245563c37771317f88a66a451546b032f050b99a",
+          "merkleProof": [
+            "0xe7ffe4fe51e27a8d294c56658e540e63a44f1297df9256992a21cf8e33ca7e8c",
+            "0x836f934f8e659133c0cb73bc13e6d7d3b64dd36f0724e93e0beb94bd3fda2013",
+            "0xefcd0fb798edd4b84c618db4fa98524cff070d60dc539c1b5fa413974be11838",
+            "0x87b5f97d503ddcf4a64778cc3e75a8decd621a84c82be212e240b2bfe151f40e"
+          ]
+        },
+        {
+          "id": "Y2-003",
+          "name": "Olivia Laurent",
+          "email": "olivia.laurent@uni.edu",
+          "major": "Software Eng.",
+          "year": 2,
+          "leaf": "0xcfc5d24a1355caa5663d7479bd9b1891d16096bec62ebd86ddc29a9efe8ef539",
+          "merkleProof": [
+            "0x0ca24adf2dd398f0f610284cc153789a9686615312f8edf0a16e2c967190dc63",
+            "0x648eebab038d91043f8b9aa219f0611c7f9322ec513ba01bb78ba248498e5d3a",
+            "0xefcd0fb798edd4b84c618db4fa98524cff070d60dc539c1b5fa413974be11838",
+            "0x87b5f97d503ddcf4a64778cc3e75a8decd621a84c82be212e240b2bfe151f40e"
+          ]
+        },
+        {
+          "id": "Y2-004",
+          "name": "Paulo Mendes",
+          "email": "paulo.mendes@uni.edu",
+          "major": "Data Science",
+          "year": 2,
+          "leaf": "0x0ca24adf2dd398f0f610284cc153789a9686615312f8edf0a16e2c967190dc63",
+          "merkleProof": [
+            "0xcfc5d24a1355caa5663d7479bd9b1891d16096bec62ebd86ddc29a9efe8ef539",
+            "0x648eebab038d91043f8b9aa219f0611c7f9322ec513ba01bb78ba248498e5d3a",
+            "0xefcd0fb798edd4b84c618db4fa98524cff070d60dc539c1b5fa413974be11838",
+            "0x87b5f97d503ddcf4a64778cc3e75a8decd621a84c82be212e240b2bfe151f40e"
+          ]
+        },
+        {
+          "id": "Y2-005",
+          "name": "Quinn Brooks",
+          "email": "quinn.brooks@uni.edu",
+          "major": "Computer Science",
+          "year": 2,
+          "leaf": "0xa05c13141642dc4c7b453e853a771d53e7934798a53e2618dc98748938309b46",
+          "merkleProof": [
+            "0x308f90ba9803f99f7fdeed1dece3ec5284a6976ea2de750c32c3461b9ad23c9b",
+            "0x0fd37e589111cf44f3ff4ec6a511e4551d5778f31c1d6596881ef800aae772aa",
+            "0x4e8a20d276a3179de5cd017909f6130d18806d7aad760038a1b98ae5bca2d186",
+            "0x87b5f97d503ddcf4a64778cc3e75a8decd621a84c82be212e240b2bfe151f40e"
+          ]
+        },
+        {
+          "id": "Y2-006",
+          "name": "Rania Khoury",
+          "email": "rania.khoury@uni.edu",
+          "major": "AI & Robotics",
+          "year": 2,
+          "leaf": "0x308f90ba9803f99f7fdeed1dece3ec5284a6976ea2de750c32c3461b9ad23c9b",
+          "merkleProof": [
+            "0xa05c13141642dc4c7b453e853a771d53e7934798a53e2618dc98748938309b46",
+            "0x0fd37e589111cf44f3ff4ec6a511e4551d5778f31c1d6596881ef800aae772aa",
+            "0x4e8a20d276a3179de5cd017909f6130d18806d7aad760038a1b98ae5bca2d186",
+            "0x87b5f97d503ddcf4a64778cc3e75a8decd621a84c82be212e240b2bfe151f40e"
+          ]
+        },
+        {
+          "id": "Y2-007",
+          "name": "Samuel Boateng",
+          "email": "samuel.boateng@uni.edu",
+          "major": "Software Eng.",
+          "year": 2,
+          "leaf": "0x7a8d3cf928830a737412a90512f35e7cad9b61518d45fee57a7e5236e7679855",
+          "merkleProof": [
+            "0x21f08757aa467c4074d8aaf18536f60a449c36d6e5f988a7134f3e649fd0a312",
+            "0x14a2e735b418297e57a7b18af113d486b8553c92c0ab1d1e406e9e83d6a2ce54",
+            "0x4e8a20d276a3179de5cd017909f6130d18806d7aad760038a1b98ae5bca2d186",
+            "0x87b5f97d503ddcf4a64778cc3e75a8decd621a84c82be212e240b2bfe151f40e"
+          ]
+        },
+        {
+          "id": "Y2-008",
+          "name": "Tessa Lind",
+          "email": "tessa.lind@uni.edu",
+          "major": "Cybersecurity",
+          "year": 2,
+          "leaf": "0x21f08757aa467c4074d8aaf18536f60a449c36d6e5f988a7134f3e649fd0a312",
+          "merkleProof": [
+            "0x7a8d3cf928830a737412a90512f35e7cad9b61518d45fee57a7e5236e7679855",
+            "0x14a2e735b418297e57a7b18af113d486b8553c92c0ab1d1e406e9e83d6a2ce54",
+            "0x4e8a20d276a3179de5cd017909f6130d18806d7aad760038a1b98ae5bca2d186",
+            "0x87b5f97d503ddcf4a64778cc3e75a8decd621a84c82be212e240b2bfe151f40e"
+          ]
+        },
+        {
+          "id": "Y2-009",
+          "name": "Umar Farooq",
+          "email": "umar.farooq@uni.edu",
+          "major": "Mathematics",
+          "year": 2,
+          "leaf": "0xc190e2a0e376f90f7e6a6956df9a7b09d01d692c223e71e38504f9fe964ea283",
+          "merkleProof": [
+            "0xc616725099d9d734b417e8cb461156ba6888dde8f989dc53d08ca64633a1e78f",
+            "0x235191a26d4ddfc5bb9cbe3000e426fd417a743b9bbc3eeab9e4b62ce43d45d6",
+            "0x5751baa444a57cca36dad7cf9836674bc773c8c53b8e3ff0b6ccbc6a11bf3d34"
+          ]
+        },
+        {
+          "id": "Y2-010",
+          "name": "Vera Kowalski",
+          "email": "vera.kowalski@uni.edu",
+          "major": "Computer Science",
+          "year": 2,
+          "leaf": "0xc616725099d9d734b417e8cb461156ba6888dde8f989dc53d08ca64633a1e78f",
+          "merkleProof": [
+            "0xc190e2a0e376f90f7e6a6956df9a7b09d01d692c223e71e38504f9fe964ea283",
+            "0x235191a26d4ddfc5bb9cbe3000e426fd417a743b9bbc3eeab9e4b62ce43d45d6",
+            "0x5751baa444a57cca36dad7cf9836674bc773c8c53b8e3ff0b6ccbc6a11bf3d34"
+          ]
+        },
+        {
+          "id": "Y2-011",
+          "name": "Will Carter",
+          "email": "will.carter@uni.edu",
+          "major": "Data Science",
+          "year": 2,
+          "leaf": "0x6a1a7ae08d1f1c9f157ff7357a70310482140d2c2e8825ebdf59f0cfc20f9900",
+          "merkleProof": [
+            "0x6366cad93df3a81afcb9baddae992168702985588c6b4351d795dd47c1bc6cdd",
+            "0x26fcfd897f25a3fdc01cf9bb281651deb2f1699320284fc7b68fb508941cb798",
+            "0x5751baa444a57cca36dad7cf9836674bc773c8c53b8e3ff0b6ccbc6a11bf3d34"
+          ]
+        },
+        {
+          "id": "Y2-012",
+          "name": "Yasmine Ali",
+          "email": "yasmine.ali@uni.edu",
+          "major": "Software Eng.",
+          "year": 2,
+          "leaf": "0x6366cad93df3a81afcb9baddae992168702985588c6b4351d795dd47c1bc6cdd",
+          "merkleProof": [
+            "0x6a1a7ae08d1f1c9f157ff7357a70310482140d2c2e8825ebdf59f0cfc20f9900",
+            "0x26fcfd897f25a3fdc01cf9bb281651deb2f1699320284fc7b68fb508941cb798",
+            "0x5751baa444a57cca36dad7cf9836674bc773c8c53b8e3ff0b6ccbc6a11bf3d34"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "year": 3,
+      "label": "Year 3 — Junior",
+      "shortLabel": "Year 3",
+      "programFocus": "Distributed Systems & Security",
+      "merkleRoot": "0x7f88d1cba45f0e797f153b585472c4c41ece31762dbfaa2ecaeafd0187b24030",
+      "eligibleCount": 12,
+      "rsaPublicKey": {
+        "modulusBits": 2048,
+        "modByteLength": 256,
+        "modulusHex": "0xa0429669564130d1ffaf242fc03dd9b6813cf71de460249ce442bd33c665c93d2b26fd904275bb216fcd2aadccfbdb48551c34dd3f7f68dd74dba80e1b26ded24a9dbdcf23b99435823fc357aff0f8422a487eb6998d6fc18021537cb0228cdd81ea40df98df510e570d8c24c684d274699eb2e0e5bcbe09ab5c48b3ed2efc7d03941d9349015f9e7e5a32ff9dc6850085bfe997a9661f41dbac86379a35bee7f26a4d339fadfe2de72192a7668b5cc172870f473173789eebd29fbdd019a8bbe37ac6fc38aabaa94fc62afe51ec55b337397d7379522246f708f1c8c6707e6c1657e924294a229d159c95affabab644b8a4306b80f18639a66669a60b38d2cd",
+        "exponentHex": "0x010001"
+      },
+      "candidates": [
+        {
+          "id": 301,
+          "name": "Zane Morales",
+          "program": "B.Sc. Cybersecurity",
+          "manifesto": "Paid summer internship board and resume/mock-interview marathon.",
+          "year": 3
+        },
+        {
+          "id": 302,
+          "name": "Amira Benali",
+          "program": "B.Sc. Computer Science",
+          "manifesto": "Research assistant matching portal linking juniors to faculty labs.",
+          "year": 3
+        },
+        {
+          "id": 303,
+          "name": "Benny Zhao",
+          "program": "B.Sc. Software Engineering",
+          "manifesto": "Open-source credit option and cloud credits for distributed systems.",
+          "year": 3
+        },
+        {
+          "id": 304,
+          "name": "Chloe Murphy",
+          "program": "B.Sc. Data Science",
+          "manifesto": "More flexible elective scheduling and recorded evening lectures.",
+          "year": 3
+        },
+        {
+          "id": 305,
+          "name": "Elena Popov",
+          "program": "B.Sc. Mathematics",
+          "manifesto": "Applied cryptography reading group preparing students for Year 4.",
+          "year": 3
+        }
+      ],
+      "students": [
+        {
+          "id": "Y3-001",
+          "name": "Zane Morales",
+          "email": "zane.morales@uni.edu",
+          "major": "Cybersecurity",
+          "year": 3,
+          "leaf": "0x7556ffbcd55c9562911c22059a04f1890661e4bd6ddfa915aa481a83760c5769",
+          "merkleProof": [
+            "0x3f1c8c9f75c1f052b1f79a38516f4d03720a72e7422603f6267802567ee6390d",
+            "0x816391ee4c7ed2167e70f68e1d2ecdd43a1352af3854a1135586455afd5379dd",
+            "0xefc423299b54e386534b3a4f25e91cbe69e65eace66c93fef448d5895e1a7d7b",
+            "0x417fddf6edc28d595249cc35dd8d035c3d8047009e66ff45923ae6d9690f495c"
+          ]
+        },
+        {
+          "id": "Y3-002",
+          "name": "Amira Benali",
+          "email": "amira.benali@uni.edu",
+          "major": "Computer Science",
+          "year": 3,
+          "leaf": "0x3f1c8c9f75c1f052b1f79a38516f4d03720a72e7422603f6267802567ee6390d",
+          "merkleProof": [
+            "0x7556ffbcd55c9562911c22059a04f1890661e4bd6ddfa915aa481a83760c5769",
+            "0x816391ee4c7ed2167e70f68e1d2ecdd43a1352af3854a1135586455afd5379dd",
+            "0xefc423299b54e386534b3a4f25e91cbe69e65eace66c93fef448d5895e1a7d7b",
+            "0x417fddf6edc28d595249cc35dd8d035c3d8047009e66ff45923ae6d9690f495c"
+          ]
+        },
+        {
+          "id": "Y3-003",
+          "name": "Benny Zhao",
+          "email": "benny.zhao@uni.edu",
+          "major": "Software Eng.",
+          "year": 3,
+          "leaf": "0x4aa1ce9ea001c0f89ad628c2c68fa4c2d849071468da3a6662cf1b46507fddb9",
+          "merkleProof": [
+            "0x993952025342489145268994f96a5ada5b80268a9deadae3949b89932825b4b9",
+            "0x73288635b1f6bbf137c1199eed45aedbc4e1ab6b292fe5c492805ea3816ae338",
+            "0xefc423299b54e386534b3a4f25e91cbe69e65eace66c93fef448d5895e1a7d7b",
+            "0x417fddf6edc28d595249cc35dd8d035c3d8047009e66ff45923ae6d9690f495c"
+          ]
+        },
+        {
+          "id": "Y3-004",
+          "name": "Chloe Murphy",
+          "email": "chloe.murphy@uni.edu",
+          "major": "Data Science",
+          "year": 3,
+          "leaf": "0x993952025342489145268994f96a5ada5b80268a9deadae3949b89932825b4b9",
+          "merkleProof": [
+            "0x4aa1ce9ea001c0f89ad628c2c68fa4c2d849071468da3a6662cf1b46507fddb9",
+            "0x73288635b1f6bbf137c1199eed45aedbc4e1ab6b292fe5c492805ea3816ae338",
+            "0xefc423299b54e386534b3a4f25e91cbe69e65eace66c93fef448d5895e1a7d7b",
+            "0x417fddf6edc28d595249cc35dd8d035c3d8047009e66ff45923ae6d9690f495c"
+          ]
+        },
+        {
+          "id": "Y3-005",
+          "name": "Daniel Ibrahim",
+          "email": "daniel.ibrahim@uni.edu",
+          "major": "Cybersecurity",
+          "year": 3,
+          "leaf": "0x10030b9c10bb96238de1ea17774996c47ca13ad86747d8eb91dcf0342e7eeb66",
+          "merkleProof": [
+            "0x14954f6d1ca3c132d889ed41b413e00920624fa4ac6b47901d20bd867e4ce7f3",
+            "0xa02135653aae1fd1c5531c7d15e3d388260bf4e4c6a76cd44136189b9c82e0ab",
+            "0x0c7b271abf6b2641b0d24a05e691439abee95e0fda8efc0e10c2335580bbe214",
+            "0x417fddf6edc28d595249cc35dd8d035c3d8047009e66ff45923ae6d9690f495c"
+          ]
+        },
+        {
+          "id": "Y3-006",
+          "name": "Elena Popov",
+          "email": "elena.popov@uni.edu",
+          "major": "Mathematics",
+          "year": 3,
+          "leaf": "0x14954f6d1ca3c132d889ed41b413e00920624fa4ac6b47901d20bd867e4ce7f3",
+          "merkleProof": [
+            "0x10030b9c10bb96238de1ea17774996c47ca13ad86747d8eb91dcf0342e7eeb66",
+            "0xa02135653aae1fd1c5531c7d15e3d388260bf4e4c6a76cd44136189b9c82e0ab",
+            "0x0c7b271abf6b2641b0d24a05e691439abee95e0fda8efc0e10c2335580bbe214",
+            "0x417fddf6edc28d595249cc35dd8d035c3d8047009e66ff45923ae6d9690f495c"
+          ]
+        },
+        {
+          "id": "Y3-007",
+          "name": "Felix Wagner",
+          "email": "felix.wagner@uni.edu",
+          "major": "Computer Science",
+          "year": 3,
+          "leaf": "0x81364761df4f3a4f99d643141c53b5f9b4fe05c11dd014d48d4aa8c0bbf87c3f",
+          "merkleProof": [
+            "0xc37a322ee214af463cb332cba8bd7d0895fce469c27b417f126f9a666a230a5f",
+            "0x1b35f4a312198972d4a3bf9db500f7699a056ca6f1d5265576390c7dea7b5e86",
+            "0x0c7b271abf6b2641b0d24a05e691439abee95e0fda8efc0e10c2335580bbe214",
+            "0x417fddf6edc28d595249cc35dd8d035c3d8047009e66ff45923ae6d9690f495c"
+          ]
+        },
+        {
+          "id": "Y3-008",
+          "name": "Hannah Lee",
+          "email": "hannah.lee@uni.edu",
+          "major": "AI & Robotics",
+          "year": 3,
+          "leaf": "0xc37a322ee214af463cb332cba8bd7d0895fce469c27b417f126f9a666a230a5f",
+          "merkleProof": [
+            "0x81364761df4f3a4f99d643141c53b5f9b4fe05c11dd014d48d4aa8c0bbf87c3f",
+            "0x1b35f4a312198972d4a3bf9db500f7699a056ca6f1d5265576390c7dea7b5e86",
+            "0x0c7b271abf6b2641b0d24a05e691439abee95e0fda8efc0e10c2335580bbe214",
+            "0x417fddf6edc28d595249cc35dd8d035c3d8047009e66ff45923ae6d9690f495c"
+          ]
+        },
+        {
+          "id": "Y3-009",
+          "name": "Isaac Mensah",
+          "email": "isaac.mensah@uni.edu",
+          "major": "Software Eng.",
+          "year": 3,
+          "leaf": "0xcb25ba0a036de1a60a865f8f8594d61787925d4dfe8711cc7cebc0458321415d",
+          "merkleProof": [
+            "0x8480d5fe4a184f9d4d416303ecda86b3ec61f6d6da699011adc473c0662b1fc6",
+            "0x51fe1fcb1cf3647183136b95ae71b4684c23d92cfd86593c9e73da3908e8e149",
+            "0x37dd5bb76ecb34aec37f0c73995d5e3f45c7bbe9070463ada490e9704e8e5648"
+          ]
+        },
+        {
+          "id": "Y3-010",
+          "name": "Julia Santos",
+          "email": "julia.santos@uni.edu",
+          "major": "Cybersecurity",
+          "year": 3,
+          "leaf": "0x8480d5fe4a184f9d4d416303ecda86b3ec61f6d6da699011adc473c0662b1fc6",
+          "merkleProof": [
+            "0xcb25ba0a036de1a60a865f8f8594d61787925d4dfe8711cc7cebc0458321415d",
+            "0x51fe1fcb1cf3647183136b95ae71b4684c23d92cfd86593c9e73da3908e8e149",
+            "0x37dd5bb76ecb34aec37f0c73995d5e3f45c7bbe9070463ada490e9704e8e5648"
+          ]
+        },
+        {
+          "id": "Y3-011",
+          "name": "Karim Nassar",
+          "email": "karim.nassar@uni.edu",
+          "major": "Computer Science",
+          "year": 3,
+          "leaf": "0x79c86a4bce43c9079c58f6e72c05e7a6feb113548fee935d0356983218f1d802",
+          "merkleProof": [
+            "0x0215cb5f2f5bc91f6e81f27caf3408118e96fe10575c71df2efab5340b709859",
+            "0x7964fd849e4d5ca91910fead69d62a5ce38b066123f74fdd0f43832a327d3878",
+            "0x37dd5bb76ecb34aec37f0c73995d5e3f45c7bbe9070463ada490e9704e8e5648"
+          ]
+        },
+        {
+          "id": "Y3-012",
+          "name": "Lina Hoang",
+          "email": "lina.hoang@uni.edu",
+          "major": "Data Science",
+          "year": 3,
+          "leaf": "0x0215cb5f2f5bc91f6e81f27caf3408118e96fe10575c71df2efab5340b709859",
+          "merkleProof": [
+            "0x79c86a4bce43c9079c58f6e72c05e7a6feb113548fee935d0356983218f1d802",
+            "0x7964fd849e4d5ca91910fead69d62a5ce38b066123f74fdd0f43832a327d3878",
+            "0x37dd5bb76ecb34aec37f0c73995d5e3f45c7bbe9070463ada490e9704e8e5648"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "year": 4,
+      "label": "Year 4 — Senior",
+      "shortLabel": "Year 4",
+      "programFocus": "Applied Cryptography & Capstone",
+      "merkleRoot": "0x4e1f9c289e42c48d315ab0e1beeb80c28d475f696fb4744e51b773bde9892071",
+      "eligibleCount": 12,
+      "rsaPublicKey": {
+        "modulusBits": 2048,
+        "modByteLength": 256,
+        "modulusHex": "0xbab1f2f9272cfeca8894457ce4a35e80e22deef07e3d70287702455a878717ec49627f82b29f8ed0d2c707f7b22871d55fb012f20ac6af869423aebd047b4cf8970bceca37431d79856c24a50c37db5ac2af7657698eac8cef8e1862fe5331ab5dace6c4ff8ff2cec8455cd7746b5e53c1f5978edb19b9140091bfe54ea6ab1588de4dcbd5f0f7651af2e3eacc0a07f0453a0160e23bab229ed4d01843000806d5780eac71064c408cf1ea7d5b5d3d70bebd035144e6fe3ee8c09a946257c163c11e58d52ad6541822c9c4fc5643657e0f47ae7f5b3388df421304c01b1152d3c2fb8fad0ec7ac275619112797d86b01c20b0c6d744e8730ceeaed973094b327",
+        "exponentHex": "0x010001"
+      },
+      "candidates": [
+        {
+          "id": 401,
+          "name": "Marco Conti",
+          "program": "M.Eng. Computer Science",
+          "manifesto": "Extended capstone showcase with industry sponsors and alumni judges.",
+          "year": 4
+        },
+        {
+          "id": 402,
+          "name": "Nadia Petrov",
+          "program": "M.Eng. Cybersecurity",
+          "manifesto": "Security audit grants for student-built capstone prototypes.",
+          "year": 4
+        },
+        {
+          "id": 403,
+          "name": "Omar Al-Sayed",
+          "program": "M.Eng. Software Eng.",
+          "manifesto": "Dedicated senior quiet rooms and graduation project budget boost.",
+          "year": 4
+        },
+        {
+          "id": 404,
+          "name": "Priya Nair",
+          "program": "M.Eng. AI & Robotics",
+          "manifesto": "Streamlined thesis formatting templates and faculty office-hour guarantees.",
+          "year": 4
+        },
+        {
+          "id": 405,
+          "name": "Tariq Darwish",
+          "program": "M.Eng. Cybersecurity",
+          "manifesto": "Cross-year knowledge transfer archive so capstone tools live on.",
+          "year": 4
+        }
+      ],
+      "students": [
+        {
+          "id": "Y4-001",
+          "name": "Marco Conti",
+          "email": "marco.conti@uni.edu",
+          "major": "Computer Science",
+          "year": 4,
+          "leaf": "0x755f68a126660e9573a69e973b0a25671a5173b02f272d1c107e78b02962d460",
+          "merkleProof": [
+            "0x44f8b6d250945e3a7e2ea864260f20fb624ba72fd1a19f54991be14febf79767",
+            "0x7f3b313a69c71429bdb2d7cfb4305f17e95b2d0b4dcb895d211620215df1c36b",
+            "0xa239daf586c5d69619508079f11da3210ab4d1827c14c7bfd7992ca4828b8f35",
+            "0xb9b5ad4b32c8200cf09501621e958e1acd57faca6fd8cd3f6a96bd553b8c8a60"
+          ]
+        },
+        {
+          "id": "Y4-002",
+          "name": "Nadia Petrov",
+          "email": "nadia.petrov@uni.edu",
+          "major": "Cybersecurity",
+          "year": 4,
+          "leaf": "0x44f8b6d250945e3a7e2ea864260f20fb624ba72fd1a19f54991be14febf79767",
+          "merkleProof": [
+            "0x755f68a126660e9573a69e973b0a25671a5173b02f272d1c107e78b02962d460",
+            "0x7f3b313a69c71429bdb2d7cfb4305f17e95b2d0b4dcb895d211620215df1c36b",
+            "0xa239daf586c5d69619508079f11da3210ab4d1827c14c7bfd7992ca4828b8f35",
+            "0xb9b5ad4b32c8200cf09501621e958e1acd57faca6fd8cd3f6a96bd553b8c8a60"
+          ]
+        },
+        {
+          "id": "Y4-003",
+          "name": "Omar Al-Sayed",
+          "email": "omar.alsayed@uni.edu",
+          "major": "Software Eng.",
+          "year": 4,
+          "leaf": "0x594b9a77f0213ed06ef1ac8a57f7f412ad866e9ad0bd7cbcc5b44794dc2d1eae",
+          "merkleProof": [
+            "0xb43cb1aa0840ea5b63ad864b01b581f5d8fcaf1ae19754341edf517087e52261",
+            "0xfe28950331f240433406e2c433fe6aefda717e6957dd4a31f390b9bea80abcf1",
+            "0xa239daf586c5d69619508079f11da3210ab4d1827c14c7bfd7992ca4828b8f35",
+            "0xb9b5ad4b32c8200cf09501621e958e1acd57faca6fd8cd3f6a96bd553b8c8a60"
+          ]
+        },
+        {
+          "id": "Y4-004",
+          "name": "Priya Nair",
+          "email": "priya.nair@uni.edu",
+          "major": "AI & Robotics",
+          "year": 4,
+          "leaf": "0xb43cb1aa0840ea5b63ad864b01b581f5d8fcaf1ae19754341edf517087e52261",
+          "merkleProof": [
+            "0x594b9a77f0213ed06ef1ac8a57f7f412ad866e9ad0bd7cbcc5b44794dc2d1eae",
+            "0xfe28950331f240433406e2c433fe6aefda717e6957dd4a31f390b9bea80abcf1",
+            "0xa239daf586c5d69619508079f11da3210ab4d1827c14c7bfd7992ca4828b8f35",
+            "0xb9b5ad4b32c8200cf09501621e958e1acd57faca6fd8cd3f6a96bd553b8c8a60"
+          ]
+        },
+        {
+          "id": "Y4-005",
+          "name": "Rafael Diaz",
+          "email": "rafael.diaz@uni.edu",
+          "major": "Computer Science",
+          "year": 4,
+          "leaf": "0x9fb74b4594bed75d16a03c575ae8d0c1f86be14f5b76231e76157142876293b0",
+          "merkleProof": [
+            "0x722be5f7b832e53e7ed44974b5de26be85efe0ae6ae0b36ba5d69bcfc5e32848",
+            "0xf4cf0e241b1a32da70ea3c51fc6bcd5256eb01921fb8b2cc0ea01023c32d7f5b",
+            "0xb6f97940c2bf55179928e8b1999f00f77a77315bd18346944cba96df1fe539fc",
+            "0xb9b5ad4b32c8200cf09501621e958e1acd57faca6fd8cd3f6a96bd553b8c8a60"
+          ]
+        },
+        {
+          "id": "Y4-006",
+          "name": "Sofia Alvarez",
+          "email": "sofia.alvarez@uni.edu",
+          "major": "Data Science",
+          "year": 4,
+          "leaf": "0x722be5f7b832e53e7ed44974b5de26be85efe0ae6ae0b36ba5d69bcfc5e32848",
+          "merkleProof": [
+            "0x9fb74b4594bed75d16a03c575ae8d0c1f86be14f5b76231e76157142876293b0",
+            "0xf4cf0e241b1a32da70ea3c51fc6bcd5256eb01921fb8b2cc0ea01023c32d7f5b",
+            "0xb6f97940c2bf55179928e8b1999f00f77a77315bd18346944cba96df1fe539fc",
+            "0xb9b5ad4b32c8200cf09501621e958e1acd57faca6fd8cd3f6a96bd553b8c8a60"
+          ]
+        },
+        {
+          "id": "Y4-007",
+          "name": "Tariq Darwish",
+          "email": "tariq.darwish@uni.edu",
+          "major": "Cybersecurity",
+          "year": 4,
+          "leaf": "0x3b440b768f606105fa006ab8cc76f50578c9a4718245780dd499430b18a119a6",
+          "merkleProof": [
+            "0x4b1d5e17a97a830783bb7190fb98320950aff5cfb9a0735b47dcce99969fc3e6",
+            "0x67d49d764b7f3ada8fd9add9e30c1675b7751fea01f49ecfbacc570c0d4ea8a9",
+            "0xb6f97940c2bf55179928e8b1999f00f77a77315bd18346944cba96df1fe539fc",
+            "0xb9b5ad4b32c8200cf09501621e958e1acd57faca6fd8cd3f6a96bd553b8c8a60"
+          ]
+        },
+        {
+          "id": "Y4-008",
+          "name": "Uma Reddy",
+          "email": "uma.reddy@uni.edu",
+          "major": "Mathematics",
+          "year": 4,
+          "leaf": "0x4b1d5e17a97a830783bb7190fb98320950aff5cfb9a0735b47dcce99969fc3e6",
+          "merkleProof": [
+            "0x3b440b768f606105fa006ab8cc76f50578c9a4718245780dd499430b18a119a6",
+            "0x67d49d764b7f3ada8fd9add9e30c1675b7751fea01f49ecfbacc570c0d4ea8a9",
+            "0xb6f97940c2bf55179928e8b1999f00f77a77315bd18346944cba96df1fe539fc",
+            "0xb9b5ad4b32c8200cf09501621e958e1acd57faca6fd8cd3f6a96bd553b8c8a60"
+          ]
+        },
+        {
+          "id": "Y4-009",
+          "name": "Victor Hugo",
+          "email": "victor.hugo@uni.edu",
+          "major": "Software Eng.",
+          "year": 4,
+          "leaf": "0x3bf047da015fc82671fdd32432e21b8571fd2b9e56ee819647b7063280b0a128",
+          "merkleProof": [
+            "0x106d8ce2c9b1c6939eefee08fe88f816bd7441a2436c8f095c133f18e3dbbb45",
+            "0xc6bb5bab7f0a6bb8d60b6c02c6b4c0306ea86a27a3d69b3edf1ea80f0f4444ca",
+            "0x9829d952adbaa3512a74e4a76e7099ba6cf76021058811f1c96c1e9ccdea3d7e"
+          ]
+        },
+        {
+          "id": "Y4-010",
+          "name": "Wendy Park",
+          "email": "wendy.park@uni.edu",
+          "major": "Computer Science",
+          "year": 4,
+          "leaf": "0x106d8ce2c9b1c6939eefee08fe88f816bd7441a2436c8f095c133f18e3dbbb45",
+          "merkleProof": [
+            "0x3bf047da015fc82671fdd32432e21b8571fd2b9e56ee819647b7063280b0a128",
+            "0xc6bb5bab7f0a6bb8d60b6c02c6b4c0306ea86a27a3d69b3edf1ea80f0f4444ca",
+            "0x9829d952adbaa3512a74e4a76e7099ba6cf76021058811f1c96c1e9ccdea3d7e"
+          ]
+        },
+        {
+          "id": "Y4-011",
+          "name": "Xander Scott",
+          "email": "xander.scott@uni.edu",
+          "major": "Cybersecurity",
+          "year": 4,
+          "leaf": "0x41c10157bccd99ac7aeb7bc572f0c640569e079d5e719f89ed1ad4474af4c09b",
+          "merkleProof": [
+            "0x691518bffcc1448812e85f4f52c2bcf688652dbdef1a62f56cbd7c47799e0c85",
+            "0x60b2db6690b926efa5a791c35fc717f7651058b277907d0df7850bfd1c18762b",
+            "0x9829d952adbaa3512a74e4a76e7099ba6cf76021058811f1c96c1e9ccdea3d7e"
+          ]
+        },
+        {
+          "id": "Y4-012",
+          "name": "Yara Haddad",
+          "email": "yara.haddad@uni.edu",
+          "major": "AI & Robotics",
+          "year": 4,
+          "leaf": "0x691518bffcc1448812e85f4f52c2bcf688652dbdef1a62f56cbd7c47799e0c85",
+          "merkleProof": [
+            "0x41c10157bccd99ac7aeb7bc572f0c640569e079d5e719f89ed1ad4474af4c09b",
+            "0x60b2db6690b926efa5a791c35fc717f7651058b277907d0df7850bfd1c18762b",
+            "0x9829d952adbaa3512a74e4a76e7099ba6cf76021058811f1c96c1e9ccdea3d7e"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "year": 5,
+      "label": "Year 5 — Graduate",
+      "shortLabel": "Year 5",
+      "programFocus": "Research & Thesis",
+      "merkleRoot": "0x8bdf01f8dd2846f0f5bfa38b1535f42919cec5a6911f9736238cf0f6274573a3",
+      "eligibleCount": 12,
+      "rsaPublicKey": {
+        "modulusBits": 2048,
+        "modByteLength": 256,
+        "modulusHex": "0xc70f059ea704c693496108f442505d1b05b9226514546072ff3c0522ec5165800415a87032e6865608d2511b1a884036bf7b8f64db0e5c738c3bc14aefeb9d84ec48a9410d1d3bc6fc8184fcdbb3710ed1cdfd6cf4f2cb1397998f0912e7643576f5293adff35f3673d4a935c5516c424cda28f779c790cbd1bcdd23912b98ea480365c32e87cddd7d310e78a5c6f8a1de9e5f986803fbef9bf2881cdebd1f04d37e1772ae82229a9260dc2ba56404c91bd0b738b359f0e7c32f35ac6589792e2073e3d5a0206dc08645c930007cbc111f877b0533df1c8c22888d1b669e9e0bc3a55b203d8682c03f772e0f0073210690b5dadd3a344429f737be7b5ffde91b",
+        "exponentHex": "0x010001"
+      },
+      "candidates": [
+        {
+          "id": 501,
+          "name": "Aisha Kone",
+          "program": "M.Sc. Cryptography",
+          "manifesto": "Conference travel stipends for accepted papers and thesis-writing retreats.",
+          "year": 5
+        },
+        {
+          "id": 502,
+          "name": "Benoit Lefevre",
+          "program": "M.Sc. Distributed Systems",
+          "manifesto": "Shared Kubernetes testbed cluster for reproducible thesis experiments.",
+          "year": 5
+        },
+        {
+          "id": 503,
+          "name": "Camila Vega",
+          "program": "M.Sc. AI Safety",
+          "manifesto": "Monthly interdisciplinary ethics & formal verification colloquia.",
+          "year": 5
+        },
+        {
+          "id": 504,
+          "name": "Dmitri Volkov",
+          "program": "M.Sc. Cryptography",
+          "manifesto": "Faster peer review turnaround for internal thesis milestone drafts.",
+          "year": 5
+        },
+        {
+          "id": 505,
+          "name": "Iris Tan",
+          "program": "M.Sc. AI Safety",
+          "manifesto": "Improved TA compensation transparency and graduate lounge upgrades.",
+          "year": 5
+        }
+      ],
+      "students": [
+        {
+          "id": "Y5-001",
+          "name": "Aisha Kone",
+          "email": "aisha.kone@uni.edu",
+          "major": "Cryptography",
+          "year": 5,
+          "leaf": "0x5dff8b8010167096774f961ac332f9bce1ab02d31d7f54f9fec6ebe39cbd65fa",
+          "merkleProof": [
+            "0x283f65f4e95a1137a3e289961398d8bb04729dc908dd048d55ff36ccd0097f8a",
+            "0x36a016a702951617b42a48b1cf020393ef2bd060c75ffa81a5a2d397daa0350b",
+            "0xd7aed146467ac69a35ac6cc119881bf025851c56e93b65df3609b237d6fc50a4",
+            "0xb8855ff131f2465948cef246378e020093f5ca136bc2b2e8dd6303922f91f8c3"
+          ]
+        },
+        {
+          "id": "Y5-002",
+          "name": "Benoit Lefevre",
+          "email": "benoit.lefevre@uni.edu",
+          "major": "Distributed Sys.",
+          "year": 5,
+          "leaf": "0x283f65f4e95a1137a3e289961398d8bb04729dc908dd048d55ff36ccd0097f8a",
+          "merkleProof": [
+            "0x5dff8b8010167096774f961ac332f9bce1ab02d31d7f54f9fec6ebe39cbd65fa",
+            "0x36a016a702951617b42a48b1cf020393ef2bd060c75ffa81a5a2d397daa0350b",
+            "0xd7aed146467ac69a35ac6cc119881bf025851c56e93b65df3609b237d6fc50a4",
+            "0xb8855ff131f2465948cef246378e020093f5ca136bc2b2e8dd6303922f91f8c3"
+          ]
+        },
+        {
+          "id": "Y5-003",
+          "name": "Camila Vega",
+          "email": "camila.vega@uni.edu",
+          "major": "AI Safety",
+          "year": 5,
+          "leaf": "0xb112b9cb95df1172fa8d79c2fcb551bb071a4e419d1c70b6f58d4c707a1dd04e",
+          "merkleProof": [
+            "0xaec224afc0ad27132ea2ef9463112c4cf6ac5039600727b55b251738d487510f",
+            "0x3df918881c1be876aa447a3021d759578de00f1b10063377207a6fda0c83c40a",
+            "0xd7aed146467ac69a35ac6cc119881bf025851c56e93b65df3609b237d6fc50a4",
+            "0xb8855ff131f2465948cef246378e020093f5ca136bc2b2e8dd6303922f91f8c3"
+          ]
+        },
+        {
+          "id": "Y5-004",
+          "name": "Dmitri Volkov",
+          "email": "dmitri.volkov@uni.edu",
+          "major": "Cryptography",
+          "year": 5,
+          "leaf": "0xaec224afc0ad27132ea2ef9463112c4cf6ac5039600727b55b251738d487510f",
+          "merkleProof": [
+            "0xb112b9cb95df1172fa8d79c2fcb551bb071a4e419d1c70b6f58d4c707a1dd04e",
+            "0x3df918881c1be876aa447a3021d759578de00f1b10063377207a6fda0c83c40a",
+            "0xd7aed146467ac69a35ac6cc119881bf025851c56e93b65df3609b237d6fc50a4",
+            "0xb8855ff131f2465948cef246378e020093f5ca136bc2b2e8dd6303922f91f8c3"
+          ]
+        },
+        {
+          "id": "Y5-005",
+          "name": "Esha Verma",
+          "email": "esha.verma@uni.edu",
+          "major": "Computer Science",
+          "year": 5,
+          "leaf": "0x53871279c7087fc3fed1dda43cdbd902f989fad07c5c861ae2c9b5a578972fb4",
+          "merkleProof": [
+            "0x0a6d0177181fbc5420678318f5bdc949c292e0dda45756a7674e3b0100c6bac7",
+            "0x8148facf231c61c526dc82153a1099ba772ad14c14172d7f2640d1bcf973bfd0",
+            "0xc7dedd206ecd00eaef7beb2e57f35025a2db5436232965cfaa51b51e95d2e8fd",
+            "0xb8855ff131f2465948cef246378e020093f5ca136bc2b2e8dd6303922f91f8c3"
+          ]
+        },
+        {
+          "id": "Y5-006",
+          "name": "Filip Novak",
+          "email": "filip.novak@uni.edu",
+          "major": "Cybersecurity",
+          "year": 5,
+          "leaf": "0x0a6d0177181fbc5420678318f5bdc949c292e0dda45756a7674e3b0100c6bac7",
+          "merkleProof": [
+            "0x53871279c7087fc3fed1dda43cdbd902f989fad07c5c861ae2c9b5a578972fb4",
+            "0x8148facf231c61c526dc82153a1099ba772ad14c14172d7f2640d1bcf973bfd0",
+            "0xc7dedd206ecd00eaef7beb2e57f35025a2db5436232965cfaa51b51e95d2e8fd",
+            "0xb8855ff131f2465948cef246378e020093f5ca136bc2b2e8dd6303922f91f8c3"
+          ]
+        },
+        {
+          "id": "Y5-007",
+          "name": "Gabriela Cruz",
+          "email": "gabriela.cruz@uni.edu",
+          "major": "Data Science",
+          "year": 5,
+          "leaf": "0xf7cf9b6a9fc0383666d5d57b54f56123271416377fa64ad96484743969ff5f3a",
+          "merkleProof": [
+            "0x3d64fe37560f584928b8b97c79c5fab3b0ebb4d6a28c66e1444c80dbbadbf387",
+            "0x5c300efcb137c7117d235152903f58294d715898a4d5c65e9809ce4564cd205b",
+            "0xc7dedd206ecd00eaef7beb2e57f35025a2db5436232965cfaa51b51e95d2e8fd",
+            "0xb8855ff131f2465948cef246378e020093f5ca136bc2b2e8dd6303922f91f8c3"
+          ]
+        },
+        {
+          "id": "Y5-008",
+          "name": "Hadi Saleh",
+          "email": "hadi.saleh@uni.edu",
+          "major": "Distributed Sys.",
+          "year": 5,
+          "leaf": "0x3d64fe37560f584928b8b97c79c5fab3b0ebb4d6a28c66e1444c80dbbadbf387",
+          "merkleProof": [
+            "0xf7cf9b6a9fc0383666d5d57b54f56123271416377fa64ad96484743969ff5f3a",
+            "0x5c300efcb137c7117d235152903f58294d715898a4d5c65e9809ce4564cd205b",
+            "0xc7dedd206ecd00eaef7beb2e57f35025a2db5436232965cfaa51b51e95d2e8fd",
+            "0xb8855ff131f2465948cef246378e020093f5ca136bc2b2e8dd6303922f91f8c3"
+          ]
+        },
+        {
+          "id": "Y5-009",
+          "name": "Iris Tan",
+          "email": "iris.tan@uni.edu",
+          "major": "AI Safety",
+          "year": 5,
+          "leaf": "0x33262666874483c5cf8faeb924e65141997be48ed579d5213bc51b46d2983121",
+          "merkleProof": [
+            "0x48a6c6719fd44f2994762ebe48f8c2cb94bf1e160a60d7e095d9d6a9bd0215e8",
+            "0x224df3e4ef7db17a8080913d96728fa6e9b14c2d1900cb3aa4f0187f743bb3c6",
+            "0xd746cefa40ec34efc5ac60663304144d3a6aa4ee2e86397c3f5ab019369355f5"
+          ]
+        },
+        {
+          "id": "Y5-010",
+          "name": "Jakob Holm",
+          "email": "jakob.holm@uni.edu",
+          "major": "Cryptography",
+          "year": 5,
+          "leaf": "0x48a6c6719fd44f2994762ebe48f8c2cb94bf1e160a60d7e095d9d6a9bd0215e8",
+          "merkleProof": [
+            "0x33262666874483c5cf8faeb924e65141997be48ed579d5213bc51b46d2983121",
+            "0x224df3e4ef7db17a8080913d96728fa6e9b14c2d1900cb3aa4f0187f743bb3c6",
+            "0xd746cefa40ec34efc5ac60663304144d3a6aa4ee2e86397c3f5ab019369355f5"
+          ]
+        },
+        {
+          "id": "Y5-011",
+          "name": "Klara Weiss",
+          "email": "klara.weiss@uni.edu",
+          "major": "Cybersecurity",
+          "year": 5,
+          "leaf": "0xf0892e6530fcef756772c26aa57833c6d7c88b78903aae5795c0a09bd21ddf08",
+          "merkleProof": [
+            "0x47d64c7df4fd41951619b5d0a067733dda87ec15f1c1f4a134c45c67c38c78f5",
+            "0x9d8c95a618c37131c4cd09b8ba7ae0f44dedd85d630a3c9056beb9adc5be7794",
+            "0xd746cefa40ec34efc5ac60663304144d3a6aa4ee2e86397c3f5ab019369355f5"
+          ]
+        },
+        {
+          "id": "Y5-012",
+          "name": "Liam O'Connor",
+          "email": "liam.oconnor@uni.edu",
+          "major": "Computer Science",
+          "year": 5,
+          "leaf": "0x47d64c7df4fd41951619b5d0a067733dda87ec15f1c1f4a134c45c67c38c78f5",
+          "merkleProof": [
+            "0xf0892e6530fcef756772c26aa57833c6d7c88b78903aae5795c0a09bd21ddf08",
+            "0x9d8c95a618c37131c4cd09b8ba7ae0f44dedd85d630a3c9056beb9adc5be7794",
+            "0xd746cefa40ec34efc5ac60663304144d3a6aa4ee2e86397c3f5ab019369355f5"
+          ]
+        }
+      ]
+    }
+  }
+}

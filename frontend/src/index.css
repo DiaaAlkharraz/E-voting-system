@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #f5f5f5;
+    color: #555555;
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    font-family: "Lato", "Open Sans", Helvetica, sans-serif;
+    color: #333333;
+  }
+
+  a {
+    color: #2e63a6;
+  }
+  a:hover {
+    color: #234b7e;
+  }
+}
+
+/* Signature ULFG rectangular academic card */
+.ulfg-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ulfg-card-hover:hover {
+  border-color: rgba(0, 0, 0, 0.28);
+  box-shadow: inset 3px 0 0 #2e63a6, 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Top-left flush ULFG category badge */
+.ulfg-cat-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f5f5f5;
+  color: #333333;
+  font-family: "Lato", "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 5px 14px 5px 12px;
+  border-bottom-right-radius: 6px;
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.ulfg-card:hover .ulfg-cat-badge-accent {
+  background-color: #285792;
+  color: #ffffff;
+}
+
+/* Buttons matching ULFG Bootstrap-inspired crispness */
+.ulfg-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 bg-[#2e63a6] hover:bg-[#234b7e] active:bg-[#1c3d66] disabled:opacity-45 disabled:pointer-events-none text-white text-sm font-semibold px-4 py-2 border border-[#234b7e] rounded-[2px] transition-colors;
+}
+
+.ulfg-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 bg-white hover:bg-[#f0f4f9] disabled:opacity-45 disabled:pointer-events-none text-[#333333] text-sm font-semibold px-4 py-2 border border-black/20 rounded-[2px] transition-colors;
+}
+
+.ulfg-btn-success {
+  @apply inline-flex items-center justify-center gap-2 bg-[#2ab27b] hover:bg-[#229668] disabled:opacity-45 disabled:pointer-events-none text-white text-sm font-semibold px-4 py-2 border border-[#229668] rounded-[2px] transition-colors;
+}
+
+.ulfg-btn-danger {
+  @apply inline-flex items-center justify-center gap-2 bg-[#d9534f] hover:bg-[#c03f3b] disabled:opacity-45 disabled:pointer-events-none text-white text-sm font-semibold px-4 py-2 border border-[#b53733] rounded-[2px] transition-colors;
+}
+
+.ulfg-btn-gold {
+  @apply inline-flex items-center justify-center gap-2 bg-[#ebb11d] hover:bg-[#d49b10] disabled:opacity-45 disabled:pointer-events-none text-[#222222] text-sm font-bold px-4 py-2 border border-[#c9930e] rounded-[2px] transition-colors;
+}
+
+.ulfg-divider {
+  border-top: 1px dashed #e6e6e6;
+}
+
+.ulfg-mono-tag {
+  @apply font-mono text-xs bg-[#f5f5f5] border border-black/15 px-2 py-0.5 text-[#333333] rounded-[2px];
+}
+
+.ulfg-input {
+  @apply w-full bg-white border border-black/25 px-3 py-2 text-sm text-[#333333] rounded-[2px] focus:outline-none focus:border-[#2e63a6] focus:ring-1 focus:ring-[#2e63a6];
+}
+
+.ulfg-table {
+  @apply w-full text-xs border-collapse;
+}
+.ulfg-table thead th {
+  @apply bg-[#f1f3f6] text-[#333333] font-bold text-left px-3 py-2.5 border-b border-black/15;
+  font-family: "Lato", "Open Sans", Helvetica, sans-serif;
+}
+.ulfg-table tbody tr {
+  @apply border-b border-[#ececec] hover:bg-[#f8fafc] transition-colors;
+}
+.ulfg-table tbody td {
+  @apply px-3 py-2.5 text-[#444444];
+}
+
+/* Subtle horizontal scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #ececec;
+}
+::-webkit-scrollbar-thumb {
+  background: #b8c2ce;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2e63a6;
+}
